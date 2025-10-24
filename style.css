@@ -1,0 +1,75 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.wrapper {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  padding: 40px;
+  text-align: center;
+  width: 90%;
+  max-width: 420px;
+}
+
+.profile img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid rgba(255,255,255,0.8);
+  margin-bottom: 10px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.profile h1 {
+  font-size: 1.6rem;
+  margin: 10px 0 5px;
+}
+
+.profile p {
+  font-size: 0.95rem;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.links a {
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.links a.linkedin { background: linear-gradient(45deg, #0077b5, #00a0dc); }
+.links a.github { background: linear-gradient(45deg, #333, #555); }
+.links a.portfolio { background: linear-gradient(45deg, #ff5722, #ff8a00); }
+.links a.resume { background: linear-gradient(45deg, #4caf50, #81c784); }
+
+.links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.8rem;
+  color: #e0e0e0;
+  opacity: 0.85;
+}
